@@ -1,4 +1,4 @@
-Для условий вставки кода в другие файлы (entries), используется синтаксис [PSI Structure](https://www.jetbrains.org/intellij/sdk/docs/basics/architectural_overview/psi.html).
+Для условий вставки кода в другие файлы ([entries](Group-format)), используется синтаксис [PSI Structure](https://www.jetbrains.org/intellij/sdk/docs/basics/architectural_overview/psi.html).
 
 По сути это древовидная структура файла с вершинами, которые можно использовать для определения места куда нужно вставить кусок кода при создании группы шаблона.
 
