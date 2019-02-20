@@ -41,4 +41,4 @@ PACKAGE_BASE=com.github.rougsig
 PROJECT_NAME=filetemplateloader
 ```
 
-Подробнее про формат файла с [шаблоном](wiki/Template-format) и [группой шаблонов](wiki/Group-format)
+Подробнее про формат файла с [шаблоном](Template-format) и [группой шаблонов](Group-format)
