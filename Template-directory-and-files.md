@@ -1,0 +1,29 @@
+Шаблоны должны размещаться в директории `.fileTemplates` в корне проекта, иначе они не подтянутся плагином.
+
+Для создания шаблонов можно использовать какие угодно исходники, но нужно придерживаться определенного формата, чтобы плагин мог правильно разобрать шаблон или их группу:
+
+1. Файлы шаблонов должны называться по формату TemplateName`.kt.ft.`, где `.kt` - формат исходников для определения языка, `TemplateName` - любое название;
+1. Файлы с описанием группы шаблонов должны называться по формату TemplateGroup`.group.json`, где `TemplateGroup` - любое название, а `group.json` - тип группы. Название группы задается внутри файла в поле `name`.
+
+Например:
+```Json
+{
+  "name": "Repository",
+  "templates": [
+    {
+      "template": "Repository.kt",
+      "fileName": "${FLOW_NAME}Repository"
+    },
+    {
+      "template": "RepositoryImpl.kt",
+      "fileName": "${FLOW_NAME}RepositoryImpl"
+    },
+    {
+      "template": "RepositoryBindings.kt",
+      "fileName": "${FLOW_NAME}RepositoryBindings",
+      "directory": "di"
+    }
+  ]
+}
+```
+
