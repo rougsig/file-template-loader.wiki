@@ -29,16 +29,4 @@
 
 Также в папке с шаблонами должен лежать файл `config.properties` с глобальными параметрами, которые требуются плагину для генерации файлов. [Подробнее](Properties).
 
-Зарезервированы следующие параметры:
-* NAME
-* PACKAGE_NAME
-* PACKAGE_BASE
-* PROJECT_NAME
-
-При этом для корректной работы в файле нужно указать только две из них:
-```
-PACKAGE_BASE=com.github.rougsig
-PROJECT_NAME=filetemplateloader
-```
-
 Подробнее про формат файла с [шаблоном](Template-format) и [группой шаблонов](Group-format)
