@@ -12,15 +12,19 @@
 Но при этом в `config.properties` можно добавлять и свои глобальные параметры.
 
 Зарезервированы следующие параметры:
-* NAME
+* FILE_NAME
 * PACKAGE_NAME
-* PACKAGE_BASE
+* MODULE_PACKAGE_NAME
+* MODULE_NAME
+* PACKAGE_NAME_TEMPLATE
 * PROJECT_NAME
+* PACKAGE_BASE
 
-Для корректной работы плагина в файле должны быть указаны только два из них:
+Для корректной работы плагина в файле должны быть указаны только следующие:
 ```
-PACKAGE_BASE=com.github.rougsig
 PROJECT_NAME=filetemplateloader
+PACKAGE_BASE=com.github.rougsig
+PACKAGE_NAME_TEMPLATE=${PACKAGE_BASE}.${MODULE_NAME_PACKAGE_CASE}
 ```
 
 ### Локальные
@@ -39,6 +43,8 @@ PROJECT_NAME=filetemplateloader
 * UPPER_SNAKE_CASE
 * LOWER_KEBAB_CASE
 * UPPER_KEBAB_CASE
+* PACKAGE_CASE
+* SOLID_CASE
 * UPPER_CASE
 * LOWER_CASE
 
