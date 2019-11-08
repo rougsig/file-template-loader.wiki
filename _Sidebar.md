@@ -1,5 +1,5 @@
 **Основное:**
-* [Введение](Intro)
+* [Введение](Home)
 * [Структура директории с шаблонами](Template-directories-and-files)
 * [Шаблоны](Template-format)
 * [Группы шаблонов](Group-format)
