@@ -11,7 +11,7 @@
 
 Может находиться как в корневой директории `.fileTemplates`, так и в подпапках с группами `.fileTemplates/GroupName`, содержит код с какими-то параметрами, которые либо подставятся автоматически или их нужно будет ввести вручную. Подробнее про формат файла с [шаблоном](Template-format). Например:
 
-```
+```kotlin
 package ${PACKAGE_NAME}
 
 import android.app.Activity
@@ -52,7 +52,7 @@ interface ${SIMPLE_NAME} {
 
 В корневой папке `.fileTemplates` могут лежать миксины. Они позволяют реализовать глобальные примеси, которые применятся к конкретным типам файлам. Подробнее про формат файла с [миксинами](Mixin-format). Например, миксины `kotlin.mixin.json` для всех файлов шаблонов расширения `kt.ft` может выглядеть так:
 
-```
+```json
 {
   "pattern": ".*.kt.ft",
   "variables": {
@@ -68,7 +68,7 @@ interface ${SIMPLE_NAME} {
 
 В корневой папке `.fileTemplates` с шаблонами может лежать файл `config.properties` с глобальными константами, которые будут доступны во всех шаблонах. Подробнее про формат файла с [константами](Constants-format). Например, `config.properties` может выглядеть так:
 
-```
+```txt
 NAVIGATION_MODULE_CLASS=ru.templateloader.app.di.module.NavigationModule
 PACKAGE_BASE=ru.templateloader
 APP_MODULE_BASE_DIRECTORY=app/src/main/kotlin/ru/templateloader/app
